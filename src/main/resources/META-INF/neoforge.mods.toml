@@ -3,7 +3,7 @@ modLoader="javafml"
 loaderVersion="[4,)"
 issueTrackerURL="https://github.com/Alexthw46/ArchwoodGood/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen"
 
-license="GNU Lesser General Public License v3.0"
+license="Custom All Rights Reserved License (see repository LICENSE)"
 [[mods]]
 modId="archwood_good"
 version="${mod_version}"
