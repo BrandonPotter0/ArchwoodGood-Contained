@@ -1,7 +1,7 @@
 # This is an example mods.toml file. It contains the data relating to the mod loader.
 modLoader="javafml"
 loaderVersion="[4,)"
-issueTrackerURL="https://github.com/Alexthw46/ArchwoodGood/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen"
+issueTrackerURL="https://github.com/BrandonPotter0/ArchwoodGood-Contained/issues"
 
 license="Custom All Rights Reserved License (see repository LICENSE)"
 [[mods]]
@@ -9,8 +9,8 @@ modId="archwood_good"
 version="${mod_version}"
 displayName="Archwood Good"
 logoFile="logo.png"
-credits="The Floofy Poofy,"
-authors="Alexthw, Xel'Bayria, TheFloofyPoofy"
+credits="Original project/fork: Alexthw; initial code: Xel'Bayria; custom textures and ongoing development: TheFloofyPoofy"
+authors="Xel'Bayria, TheFloofyPoofy"
 description='''
 Added missing Wood Goods for WoodTypes from Ars Nouveau & Ars Elemental. Enhance the compatibility with Every Compat.
 '''
