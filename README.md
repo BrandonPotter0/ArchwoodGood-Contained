@@ -27,7 +27,7 @@ The mod expands the Archwood ecosystem with additional wood content, tree growth
 | **Minecraft** | **1.21.1** |
 | **Mod loader** | **NeoForge** |
 | **NeoForge build** | 21.1.233 |
-| **License** | GNU Lesser General Public License v3.0 |
+| **License** | Custom All Rights Reserved License (with limited modpack and addon API permissions) |
 
 **[⬇ Download Archwood Good 1.2.12](https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases/tag/1.2.12)**
 
@@ -104,9 +104,11 @@ Archwood Good registers its Dawning and Blinding Archwood saplings and Archfruit
 
 1. Install **Minecraft 1.21.1** with **NeoForge**.
 2. Install the required dependencies listed below.
-3. Download the latest Archwood Good JAR from the [Releases page](https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases).
+3. For a standalone installation, download the latest Archwood Good JAR from the [GitHub Releases page](https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases).
 4. Place the JAR in your Minecraft instance's `mods` folder.
 5. Launch the game using your NeoForge profile.
+
+**Modpack creators:** If Archwood Good is included in a modpack, the mod must be obtained by the modpack's users through the official Archwood Good project page on CurseForge or Modrinth. Do not bundle the JAR in the modpack archive, mirror it, or re-upload it. The official platform links will be listed here when available.
 
 Use the release asset ending in `.jar`; do not install a `-sources.jar` file if one is provided.
 
@@ -144,9 +146,7 @@ Archwood Good is designed for the Ars Nouveau and Ars Elemental ecosystem. It al
 
 ## Credits & License
 
-Archwood Good builds on the original Archwood Good project by **Alexthw** and **Xel'Bayria**.
-
-Current project authors: **Alexthw, Xel'Bayria, and TheFloofyPoofy**.
+Archwood Good continues from the original Archwood Good project and fork provided by **Alexthw** and **Xel'Bayria**. **Xel'Bayria** developed the initial code for this project. **TheFloofyPoofy** created the project's custom texture assets and contributed to its ongoing development.
 
 Special thanks to the developers and contributors of:
 
@@ -154,7 +154,12 @@ Special thanks to the developers and contributors of:
 - [Ars Elemental](https://github.com/Alexthw46/Ars-Elemental)
 - The NeoForge project and the wider Minecraft modding community.
 
-This project is licensed under the **GNU Lesser General Public License v3.0 (LGPL-3.0)**. See the repository's license file for the full license text.
+**License: Custom All Rights Reserved License.** Archwood Good is not released under the GPL, LGPL, or Unlicense. All rights are reserved by the respective rights holders, except for the limited permissions expressly granted for:
+
+- Including Archwood Good in modpacks, provided each user obtains the mod through its official CurseForge or Modrinth project page. Modpacks must not bundle, mirror, or independently redistribute the Archwood Good JAR.
+- Using Archwood Good's publicly exposed library/API to develop and distribute independent addons and compatibility integrations for Archwood Good, Ars Nouveau, and Ars Elemental. This does not permit copying or redistributing Archwood Good's implementation code, textures, artwork, or other assets.
+
+All other copying, modification for public distribution, redistribution, or reuse requires prior written permission from the relevant rights holders. See [LICENSE](LICENSE) for the complete terms.
 
 ## Issues & Contributions
 
