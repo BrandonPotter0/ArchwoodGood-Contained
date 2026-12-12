@@ -1,24 +1,103 @@
-This is free and unencumbered software released into the public domain.
+ARCHWOOD GOOD
+CUSTOM ALL RIGHTS RESERVED LICENSE
+Version 1.0 — 12 December 2026
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+IMPORTANT
+This is a custom, project-specific license notice. It is not the GNU GPL,
+GNU LGPL, or Unlicense. The permissions below are limited exceptions to the
+general reservation of rights.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+1. SCOPE AND RIGHTS
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+"Archwood Good" means the Archwood Good project and the code, textures,
+artwork, documentation, and other materials in this repository that are
+owned or controlled by the relevant Archwood Good rights holders.
 
-For more information, please refer to <http://unlicense.org>
+All rights in Archwood Good are reserved by their respective rights holders,
+except for the specific permissions expressly granted in Sections 2 and 3.
+
+No general permission is granted to copy, modify, publish, redistribute,
+sublicense, sell, or otherwise reuse Archwood Good or its materials. Any use
+not expressly permitted by this license requires prior written permission
+from the relevant rights holder(s).
+
+This license does not claim ownership of, or change the license for,
+third-party software, assets, libraries, or other materials included in or
+required by Archwood Good. Those materials remain subject to their own
+copyrights and license terms.
+
+2. MODPACK PERMISSION
+
+Permission is granted to include Archwood Good as a mod dependency in
+Minecraft modpacks, whether public or private, subject to all of the
+following conditions:
+
+a. Each person installing or using the modpack must obtain Archwood Good
+   through its official Archwood Good project page on CurseForge or Modrinth.
+b. The modpack must use the platform's normal project/dependency reference
+   or download mechanism so that the user obtains the mod from that official
+   project page.
+c. The modpack creator must not bundle the Archwood Good JAR inside the
+   modpack archive, mirror or host the JAR, re-upload it, or distribute it
+   separately.
+d. This permission does not authorize reuse of Archwood Good's source code,
+   textures, artwork, or other assets outside the modpack inclusion described
+   in this section.
+
+If an official CurseForge or Modrinth project page is unavailable, obtain
+written permission from the relevant rights holder(s) before including
+Archwood Good in a modpack through another distribution method.
+
+3. ADDON AND LIBRARY/API PERMISSION
+
+Permission is granted to developers to use the publicly exposed
+Archwood Good library/API to create, maintain, and distribute independent
+addons, integrations, and compatibility projects that work with Archwood
+Good, Ars Nouveau, and/or Ars Elemental.
+
+This permission is subject to the following conditions:
+
+a. The addon must use Archwood Good as a separately installed dependency.
+   It must not bundle, mirror, or redistribute the Archwood Good JAR.
+b. The permission covers use of the publicly exposed library/API for
+   interoperability. It does not permit copying, adapting, or redistributing
+   Archwood Good's implementation code except where the relevant rights
+   holder has separately authorized that use in writing.
+c. It does not permit reuse or redistribution of Archwood Good textures,
+   artwork, models, sounds, documentation, or other assets.
+d. The addon must not imply that it is an official Archwood Good release or
+   is endorsed by the Archwood Good project.
+e. This permission does not grant any rights to Ars Nouveau, Ars Elemental,
+   or any third-party project. Addon developers remain responsible for
+   complying with the separate licenses and terms that apply to those works.
+
+This section does not require an addon to adopt this custom license. The
+addon developer retains responsibility for choosing and complying with the
+license applicable to their own original addon, subject to the restrictions
+above and any third-party terms.
+
+4. ATTRIBUTION AND PROJECT IDENTITY
+
+The original Archwood Good project and fork are credited to Alexthw and
+Xel'Bayria. Current project contributions are credited in the repository's
+README. Nothing in this license grants permission to use project names,
+logos, or branding in a way that falsely suggests authorship, affiliation,
+or endorsement.
+
+5. NO OTHER RIGHTS; NO WARRANTY
+
+Except for the limited permissions in Sections 2 and 3, no rights or
+licenses are granted, whether by implication, estoppel, or otherwise.
+
+Archwood Good is provided "AS IS", to the extent permitted by applicable
+law, without warranties or conditions of any kind. The rights holders are
+not liable for claims or damages arising from use of the project, except
+where liability cannot lawfully be excluded.
+
+6. PERMISSION CONTACT
+
+For permissions beyond those expressly granted here, contact the Archwood
+Good project maintainers through the official repository:
+https://github.com/BrandonPotter0/ArchwoodGood-Contained
+
+END OF LICENSE
