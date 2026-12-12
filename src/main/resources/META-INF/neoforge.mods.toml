@@ -22,15 +22,19 @@ side = "BOTH"
 
 [[dependencies.archwood_good]]
 modId = "ars_nouveau"
+type="required"
+reason = "Archwood Good is an addon of Ars Nouveau"
 versionRange = "[1.21.1-5.4,)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.archwood_good]]
 modId = "ars_elemental"
+type="optional"
 versionRange = "[0.7.11.2,)"
 ordering = "AFTER"
 side = "BOTH"
+
 [[dependencies.archwood_good]]
 modId="terrablender"
 type="optional"
@@ -46,5 +50,6 @@ reason = "In-game config screen for Giant Archwood Trees"
 versionRange = "*"
 ordering = "NONE"
 side = "CLIENT"
+
 [[mixins]]
 config="archwood_good.mixins.json"
