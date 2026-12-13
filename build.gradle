@@ -8,9 +8,9 @@ plugins {
 }
 
 base {
-    version = "${mod_version}"
     group = 'com.alexthw.archwood_good' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
     archivesName = "${mod_id}"
+    version = "${minecraft_version}-${mod_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -200,7 +200,7 @@ dependencies {
 
 // Example for how to get properties into the manifest for reading by the runtime..
 jar {
-    archiveFileName = "Archwood_Good-${project.version}.jar"
+    archiveClassifier = "neoforge"
     manifest {
         attributes([
                 "Specification-Title"     : "ArsNouveau Addon",
@@ -212,6 +212,10 @@ jar {
                 "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
         ])
     }
+}
+tasks.named('sourcesJar', Jar) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    archiveClassifier = "neoforge-sources"
 }
 
 publishing {
@@ -233,21 +237,28 @@ publishing {
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
-tasks.named('sourcesJar', Jar) {
-    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-}
 
 tasks.named('processResources', ProcessResources).configure {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 
-    def modVersion = project.version.toString()
-    inputs.property('mod_version', modVersion)
+//    def modVersion = project.version.toString()
+    inputs.property('mod_version', "${mod_version}")
+    inputs.property('mod_name', "${mod_name}")
+    inputs.property('authors', "${mod_authors}")
+    inputs.property('description', "${mod_description}")
+    inputs.property('modUrl', "${mod_homepage}")
+    inputs.property('issueTrackerURL', "${mod_github}")
 
     // Keep the NeoForge mod metadata version in lockstep with gradle.properties.
     doLast {
         def modsToml = new File(destinationDir, 'META-INF/neoforge.mods.toml')
         if (modsToml.exists()) {
-            modsToml.text = modsToml.text.replace('${mod_version}', modVersion)
+            modsToml.text = modsToml.text.replace('${mod_version}', "${mod_version}")
+            modsToml.text = modsToml.text.replace('${mod_name}', "${mod_name}")
+            modsToml.text = modsToml.text.replace('${mod_authors}', "${mod_authors}")
+            modsToml.text = modsToml.text.replace('${mod_description}', "${mod_description}")
+            modsToml.text = modsToml.text.replace('${mod_homepage}', "${mod_homepage}")
+            modsToml.text = modsToml.text.replace('${mod_github}', "${mod_github}")
         }
     }
 }
@@ -257,5 +268,37 @@ idea {
     module {
         downloadSources = true
         downloadJavadoc = true
+    }
+}
+
+tasks.register('gitTag') {
+    group = 'release'
+    description = 'Create and push git tag from project version'
+
+    doLast {
+        def execOps = services.get(ExecOperations)
+        def tag = project.version.toString()
+
+        // check if tag already exists
+        def stdout = new ByteArrayOutputStream()
+        execOps.exec {
+            commandLine 'git', 'tag', '-l', tag
+            standardOutput = stdout
+        }
+
+        if (!stdout.toString().trim().isEmpty()) {
+            logger.warn("Git tag '${tag}' already exists")
+        } else {
+
+            // create annotated tag
+            execOps.exec {
+                commandLine 'git', 'tag', '-a', tag, '-m', "Release ${tag}"
+            }
+
+            // push tag
+            execOps.exec {
+                commandLine 'git', 'push', 'origin', tag
+            }
+        }
     }
 }
