@@ -1,7 +1,7 @@
 # Archwood Good
 
 <p align="center">
-  <img src=".github/assets/Floofy’s Arcane Pixel Logo.png" alt="Archwood Good — Floofy the Archwizard of Archwood" width="100%">
+  <img src=".github/assets/Floofys_Arcane_Pixel_Logo.png" alt="Archwood Good — Floofy the Archwizard of Archwood" width="100%">
 </p>
 
 <p align="center">
@@ -18,38 +18,54 @@
 
 The mod expands the Archwood ecosystem with additional wood content, tree growth, forest and cave environments, world-generation features, recipes, and compatibility improvements. Its goal is to make Archwood feel like a complete and varied part of a magical Minecraft world.
 
-## Version & Downloads
-
-| | |
-|---|---|
-| **Project version** | **1.2.12** |
-| **Latest release** | **1.2.12** |
-| **Minecraft** | **1.21.1** |
-| **Mod loader** | **NeoForge** |
-| **NeoForge build** | 21.1.233 |
-| **License** | Custom All Rights Reserved License (with limited modpack and addon API permissions) |
-
-**[⬇ Download Archwood Good 1.2.12](https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases/tag/1.2.12)**
-
-For previous versions, see the [Releases page](https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases).
-
-## Features
+## Contents
 
 ### 🌳 Expanded Archwood family
 
-Archwood Good supports the seven Archwood colours:
+It fills out the Archwood wood family with additional building and decorative content
 
-- 🔴 **Blazing (Red)**
-- 🔵 **Cascading (Blue)**
-- 🟢 **Flourishing (Green)**
-- 🟣 **Vexing (Purple)**
-- 🟡 **Flashing (Yellow)**
-- 🟠 **Dawning (Orange)**
-- ⚪ **Blinding (White)**
+Archwood Good adds 2 new Archwood colours & supports the 6 Archwood colours from **Ars Nouveau** & **Ars Elemental**:
 
-It fills out the Archwood wood family with additional building and decorative content, including logs, stripped logs, wood, planks, stairs, slabs, doors, trapdoors, signs, hanging signs, boats, saplings, leaves, barrels, and related blocks and items.
+- ⚫ **Fading (Archwood)** - Ars Nouveau
+- 🔴 **Blazing (Red)** - Ars Nouveau
+- 🔵 **Cascading (Blue)** - Ars Nouveau
+- 🟢 **Flourishing (Green)** - Ars Nouveau
+- 🟣 **Vexing (Purple)** - Ars Nouveau
+- 🟡 **Flashing (Yellow)** - Ars Elemental
+- 🟠 **Dawning (Orange)** - NEW
+- ⚪ **Blinding (White)** - NEW
+
+<div class="spoiler" data-title="Click for more details">
+
+#### **Existing children: (List of blocks that are already added by Ars Nouveau & Ars Elemental):**
+- Logs
+- Stripped Logs
+- Wood
+- Stripped Wood
+- Leaves
+
+#### **The following blocks are added for all Archwood Types:** 
+- Planks
+- Slabs
+- Stairs
+- Signs & Hanging-Signs
+- Leaves
+- Barrels
+
+NOTE: these blocks are what **Ars Nouveau** & **Ars Elemental** are missing
+
+#### **New blocks coming soon:** 
+- Boats
+- Doors
+- Trapdoors
+- Fences
+- Fence Gates
+
+</div>
 
 ### 🌱 Tree growth
+
+<div class="spoiler" data-title="Click for more details">
 
 The expanded tree system includes:
 
@@ -61,9 +77,13 @@ The expanded tree system includes:
 - Additional natural generation for Dawning and Blinding Archwood.
 - Rare mixed-colour forest generation.
 
+</div>
+
 ### 🌲 Forests and world generation
 
 Archwood Good adds and expands specialized Archwood environments.
+
+<div class="spoiler" data-title="Click for more details">
 
 #### Dawning and Blinding Archwood forests
 
@@ -80,6 +100,8 @@ A specialized underground environment with glacial Archwood growth, blue and whi
 #### Giant Archwood forests
 
 Giant Archwood Trees can generate naturally in Archwood Forests. This feature is enabled by default and can be disabled in the mod configuration.
+
+</div>
 
 ### 🏛️ Ancient Archwood Tree
 
@@ -148,11 +170,15 @@ Archwood Good is designed for the Ars Nouveau and Ars Elemental ecosystem. It al
 
 Archwood Good continues from the original Archwood Good project and fork provided by **Alexthw** and **Xel'Bayria**. **Xel'Bayria** developed the initial code for this project. **TheFloofyPoofy** created the project's custom texture assets and contributed to its ongoing development.
 
-Special thanks to the developers and contributors of:
+<div class="spoiler" data-title="Click for more details">
 
+Archwood Good builds on the original Archwood Good project by **Alexthw** and **Xel'Bayria**.
+
+Current project authors: **Alexthw, Xel'Bayria, and TheFloofyPoofy**.
+
+Special thanks to the developers and contributors of:
 - [Ars Nouveau](https://github.com/Ars-Nouveau/Ars-Nouveau)
 - [Ars Elemental](https://github.com/Alexthw46/Ars-Elemental)
-- The NeoForge project and the wider Minecraft modding community.
 
 **License: Custom All Rights Reserved License.** Archwood Good is not released under the GPL, LGPL, or Unlicense. All rights are reserved by the respective rights holders, except for the limited permissions expressly granted for:
 
@@ -164,6 +190,8 @@ All other copying, modification for public distribution, redistribution, or reus
 ## Issues & Contributions
 
 Found a bug or have an idea? Please open an issue in the [GitHub issue tracker](https://github.com/BrandonPotter0/ArchwoodGood-Contained/issues). When reporting a problem, include your Minecraft version, NeoForge version, Archwood Good version, relevant dependency versions, and a crash report or log when available.
+
+</div>
 
 ---
 
