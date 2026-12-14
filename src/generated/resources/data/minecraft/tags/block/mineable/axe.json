@@ -17,6 +17,8 @@
     "archwood_good:orange_archwood_hanging_sign",
     "archwood_good:orange_archwood_log",
     "archwood_good:stripped_orange_archwood_log",
+    "archwood_good:orange_archwood_wood",
+    "archwood_good:stripped_orange_archwood_wood",
     "ars_nouveau:purple_archwood_planks",
     "ars_nouveau:purple_archwood_slab",
     "ars_nouveau:purple_archwood_stairs",
@@ -34,6 +36,8 @@
     "archwood_good:white_archwood_hanging_sign",
     "archwood_good:white_archwood_log",
     "archwood_good:stripped_white_archwood_log",
+    "archwood_good:white_archwood_wood",
+    "archwood_good:stripped_white_archwood_wood",
     {
       "id": "ars_elemental:yellow_archwood_planks",
       "required": false
@@ -56,10 +60,6 @@
     },
     "ars_nouveau:archwood_log",
     "ars_nouveau:stripped_archwood_log",
-    "archwood_good:orange_archwood_wood",
-    "archwood_good:stripped_orange_archwood_wood",
-    "archwood_good:white_archwood_wood",
-    "archwood_good:stripped_white_archwood_wood",
     "ars_nouveau:archwood_wood",
     "ars_nouveau:stripped_archwood_wood"
   ]

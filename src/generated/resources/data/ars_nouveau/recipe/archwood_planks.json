@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "tag": "ars_nouveau:archwood_logs"
+      "tag": "c:logs/archwood"
     }
   ],
   "result": {

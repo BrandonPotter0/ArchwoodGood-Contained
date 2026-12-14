@@ -33,8 +33,15 @@ import static com.hollingsworth.arsnouveau.common.datagen.ItemTagProvider.SHADY_
 
 public class AWGItemTagsProvider extends ItemTagsProvider {
 
-    public static final TagKey<Item> ARCHWOOD_LOG_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood"));
-    public static final TagKey<Item> ARCHWOOD_STRIPPED_LOG_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood_stripped"));
+    public static final TagKey<Item> ARCHWOODS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood"));
+    public static final TagKey<Item> STRIPPED_ARCHWOODS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/stripped_archwood"));
+
+    public static final TagKey<Item> ARCHWOOD_LOGS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "archwood_logs"));
+    public static final TagKey<Item> STRIPPED_ARCHWOOD_LOGS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "stripped_archwood_logs"));
+
+    public static final TagKey<Item> ARCHWOOD_WOODS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "archwood_woods"));
+    public static final TagKey<Item> STRIPPED_ARCHWOOD_WOODS_TAG = ItemTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "stripped_archwood_woods"));
+
     public static Map<String, TagKey<Item>> tagMap = new HashMap<>();
 
     public AWGItemTagsProvider(DataGenerator gen, CompletableFuture<HolderLookup.Provider> provider, BlockTagsProvider blockTagsProvider, @Nullable ExistingFileHelper existingFileHelper) {
@@ -69,9 +76,13 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
                 if (sign != null) this.tag(ItemTags.SIGNS).add(sign);
                 if (hangingSign != null) this.tag(ItemTags.HANGING_SIGNS).add(hangingSign);
 
+                this.tag(ARCHWOOD_LOGS_TAG).add(log);
+                if (wood != null) this.tag(ARCHWOOD_WOODS_TAG).add(wood);
+                if (stripped_log != null) this.tag(STRIPPED_ARCHWOOD_LOGS_TAG).add(stripped_log);
+                if (stripped_wood != null) this.tag(STRIPPED_ARCHWOOD_WOODS_TAG).add(stripped_wood);
             }
 
-                /// Archwood Good
+            /// Archwood Good
             if (woodTypeId.matches(ArchwoodGood.MODID + ":.*")) {
                 Item log = woodType.log.asItem();
                 Item stripped_log = woodType.getItemOfThis(VanillaWoodChildKeys.STRIPPED_LOG);
@@ -88,8 +99,8 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
                 TagKey<Item> logTag = ItemTags.create(Utils.getID(log).withSuffix("s"));
                 this.tag(logTag).add(log, stripped_log, wood, stripped_wood);
                 tagMap.put(woodTypeId, logTag);
-                this.tag(ARCHWOOD_LOG_TAG).add(log, stripped_log, wood, stripped_wood);
-                this.tag(ARCHWOOD_STRIPPED_LOG_TAG).add(stripped_log, stripped_wood);
+                this.tag(ARCHWOODS_TAG).add(log, stripped_log, wood, stripped_wood);
+                this.tag(STRIPPED_ARCHWOODS_TAG).add(stripped_log, stripped_wood);
                 this.tag(ItemTags.PLANKS).add(planks);
 //                if (slab != null) {
 //                    this.tag(ItemTags.SLABS).add(slab);
@@ -121,13 +132,13 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
 
 
         /// FADING_ARCHWOOD
-        this.tag(ARCHWOOD_LOG_TAG).add(
+        this.tag(ARCHWOODS_TAG).add(
                 AWGBlockRegistry.FADING_ARCHWOOD_LOG.get().asItem(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_LOG.get().asItem(),
                 AWGBlockRegistry.FADING_ARCHWOOD_WOOD.get().asItem(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_WOOD.get().asItem()
         );
-        this.tag(ARCHWOOD_STRIPPED_LOG_TAG).add(
+        this.tag(STRIPPED_ARCHWOODS_TAG).add(
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_LOG.get().asItem(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_WOOD.get().asItem()
         );

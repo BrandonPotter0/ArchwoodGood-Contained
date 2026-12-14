@@ -25,8 +25,14 @@ import static com.hollingsworth.arsnouveau.common.datagen.BlockTagProvider.MAGIC
 
 public class AWGBlockTagsProvider extends BlockTagsProvider {
 
-    public static final TagKey<Block> ARCHWOOD_LOG_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood"));
-    public static final TagKey<Block> ARCHWOOD_STRIPPED_LOG_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood_stripped"));
+    public static final TagKey<Block> ARCHWOODS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/archwood"));
+    public static final TagKey<Block> STRIPPED_ARCHWOODS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath("c", "logs/stripped_archwood"));
+
+    public static final TagKey<Block> ARCHWOOD_LOGS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "archwood_logs"));
+    public static final TagKey<Block> STRIPPED_ARCHWOOD_LOGS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "stripped_archwood_logs"));
+
+    public static final TagKey<Block> ARCHWOOD_WOODS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "archwood_woods"));
+    public static final TagKey<Block> STRIPPED_ARCHWOOD_WOODS_TAG = BlockTags.create(ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "stripped_archwood_woods"));
 
     public AWGBlockTagsProvider(DataGenerator gen, CompletableFuture<HolderLookup.Provider> provider, @Nullable ExistingFileHelper existingFileHelper) {
         super(gen.getPackOutput(), provider, ArchwoodGood.MODID, existingFileHelper);
@@ -120,6 +126,12 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
 
                 }
 
+                /// All of WoodTypes
+                this.tag(ARCHWOOD_LOGS_TAG).add(log);
+                if (wood != null) this.tag(ARCHWOOD_WOODS_TAG).add(wood);
+                if (stripped_log != null) this.tag(STRIPPED_ARCHWOOD_LOGS_TAG).add(stripped_log);
+                if (stripped_wood != null) this.tag(STRIPPED_ARCHWOOD_WOODS_TAG).add(stripped_wood);
+
                 /// Archwood Good
                 if (woodTypeId.matches(ArchwoodGood.MODID + ":.*")) {
                     // Tag Key
@@ -127,8 +139,9 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
                     this.tag(logTag).add(log, stripped_log, wood, stripped_wood);
 
                     logsTag(log, stripped_log, wood, stripped_wood);
-                    this.tag(ARCHWOOD_LOG_TAG).add(log, stripped_log, wood, stripped_wood);
-                    this.tag(ARCHWOOD_STRIPPED_LOG_TAG).add(stripped_log, stripped_wood);
+                    this.tag(ARCHWOODS_TAG).add(log, stripped_log, wood, stripped_wood);
+                    this.tag(STRIPPED_ARCHWOODS_TAG).add(stripped_log, stripped_wood);
+
 
                     if (leaves != null) this.tag(BlockTags.LEAVES).add(leaves);
                 }
@@ -142,7 +155,7 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
         }
 
         /// FADING_ARCHWOOD
-        this.tag(ARCHWOOD_LOG_TAG).add(
+        this.tag(ARCHWOODS_TAG).add(
                 AWGBlockRegistry.FADING_ARCHWOOD_LOG.get(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_LOG.get(),
                 AWGBlockRegistry.FADING_ARCHWOOD_WOOD.get(),
@@ -154,7 +167,7 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
                 AWGBlockRegistry.FADING_ARCHWOOD_WOOD.get(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_WOOD.get()
         );
-        this.tag(ARCHWOOD_STRIPPED_LOG_TAG).add(
+        this.tag(STRIPPED_ARCHWOODS_TAG).add(
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_LOG.get(),
                 AWGBlockRegistry.STRIPPED_FADING_ARCHWOOD_WOOD.get()
         );
