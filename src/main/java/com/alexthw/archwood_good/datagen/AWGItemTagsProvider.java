@@ -85,7 +85,7 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
                 Block archfruit = woodType.getBlockOfThis("archfruit");
 
                 // Tag Key - example: archwood_good:white_archwood_logs
-TagKey<Item> logTag = ItemTags.create(Utils.getID(log).withSuffix("s"));
+                TagKey<Item> logTag = ItemTags.create(Utils.getID(log).withSuffix("s"));
                 this.tag(logTag).add(log, stripped_log, wood, stripped_wood);
                 tagMap.put(woodTypeId, logTag);
                 this.tag(ARCHWOOD_LOG_TAG).add(log, stripped_log, wood, stripped_wood);
