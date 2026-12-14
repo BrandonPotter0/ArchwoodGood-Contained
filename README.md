@@ -14,9 +14,16 @@
   <a href="https://github.com/BrandonPotter0/ArchwoodGood-Contained">Source Code</a>
 </p>
 
-**Archwood Good** is an expansion and companion mod for [Ars Nouveau](https://github.com/Ars-Nouveau/Ars-Nouveau) and [Ars Elemental](https://github.com/Alexthw46/Ars-Elemental), for Minecraft **1.21.1** on **NeoForge**.
+## About
+
+Archwood Good is an expansion and companion mod for Ars Nouveau and Ars Elemental
 
 The mod expands the Archwood ecosystem with additional wood content, tree growth, forest and cave environments, world-generation features, recipes, and compatibility improvements. Its goal is to make Archwood feel like a complete and varied part of a magical Minecraft world.
+
+Archwood Good ensure that there is a 100% compatibility between:
+- [Every Comp (Wood Good)](https://www.curseforge.com/minecraft/mc-mods/every-compat)
+- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
+- [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 
 ## Contents
 
@@ -35,7 +42,8 @@ Archwood Good adds 2 new Archwood colours & supports the 6 Archwood colours from
 - 🟠 **Dawning (Orange)** - NEW
 - ⚪ **Blinding (White)** - NEW
 
-<div class="spoiler" data-title="Click for more details">
+<details>
+<summary>Click for More Info</summary>
 
 #### **Existing children: (List of blocks that are already added by Ars Nouveau & Ars Elemental):**
 - Logs
@@ -61,11 +69,12 @@ NOTE: these blocks are what **Ars Nouveau** & **Ars Elemental** are missing
 - Fences
 - Fence Gates
 
-</div>
+</details>
 
 ### 🌱 Tree growth
 
-<div class="spoiler" data-title="Click for more details">
+<details>
+<summary>Tree Growth Details</summary>
 
 The expanded tree system includes:
 
@@ -77,13 +86,14 @@ The expanded tree system includes:
 - Additional natural generation for Dawning and Blinding Archwood.
 - Rare mixed-colour forest generation.
 
-</div>
+</details>
 
 ### 🌲 Forests and world generation
 
 Archwood Good adds and expands specialized Archwood environments.
 
-<div class="spoiler" data-title="Click for more details">
+<details>
+<summary>Forests & World Generation Details</summary>
 
 #### Dawning and Blinding Archwood forests
 
@@ -101,15 +111,23 @@ A specialized underground environment with glacial Archwood growth, blue and whi
 
 Giant Archwood Trees can generate naturally in Archwood Forests. This feature is enabled by default and can be disabled in the mod configuration.
 
-</div>
+</details>
 
 ### 🏛️ Ancient Archwood Tree
 
+<details>
+<summary>Ancient Archwood Tree Detail</summary>
+  
 The Ancient Archwood Tree is a rare, large-scale landmark structure in the Archwood ecosystem. It features an enormous interconnected tree with multiple branches, large roots, mixed Archwood foliage, and magical lighting.
 
 A configurable circular exclusion zone helps preserve the space around the structure by preventing regular Archwood trees from generating too close to it. The exclusion can be disabled, and its radius can be adjusted in the configuration.
 
+</details>
+
 ### 🔨 Recipes and crafting
+
+<details>
+<summary>Recipes Detail</summary>
 
 Archwood Good expands crafting and processing options for the Archwood family, including:
 
@@ -118,11 +136,21 @@ Archwood Good expands crafting and processing options for the Archwood family, i
 - Fading Archwood conversion recipes using an Amethyst Shard.
 - Supporting block tags, loot tables, and recipe data.
 
+</details>
+
 ### ✨ Ars Elemental ritual integration
+
+<details>
+<summary>Ritual Integration Detail</summary>
 
 Archwood Good registers its Dawning and Blinding Archwood saplings and Archfruit pods with Ars Elemental's shared Archwood variant registry. This supports the Tablet of Forestation ritual and allows Dawnberry and Lightchee pods to augment **Conjure Island: Archwood Forest**, selecting the Dawning and Blinding Archwood biome keys respectively. Fading Archwood is available through the Tablet of Forestation ritual and can be selected for Conjure Island: Archwood Forest by offering a vanilla Wither Rose. Mixed Archwood forest generation retains the five original Ars Elemental variants alongside Dawning and Blinding.
 
+</details>
+
 ## Installation
+
+<details>
+<summary>How to install</summary>
 
 1. Install **Minecraft 1.21.1** with **NeoForge**.
 2. Install the required dependencies listed below.
@@ -134,21 +162,38 @@ Archwood Good registers its Dawning and Blinding Archwood saplings and Archfruit
 
 Use the release asset ending in `.jar`; do not install a `-sources.jar` file if one is provided.
 
+</details>
+
+I recommend Minecraft Launcher (PrismLauncher, Curseforge App, or Modrinth App) that will take care of the installation for you. it will save you the headache.
+
 ## Dependencies
+
+<details>
+<summary>Required Mods</summary>
 
 The following mods are required:
 
-- [Ars Nouveau](https://github.com/Ars-Nouveau/Ars-Nouveau) — provides the core Archwood ecosystem.
-- [Ars Elemental](https://github.com/Alexthw46/Ars-Elemental) — provides additional Archwood variants and integration.
+- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) — provides the core Archwood ecosystem.
+
+</details>
+
+<details>
+<summary>Optional Mods</summary>
 
 Optional integrations:
 
-- **TerraBlender** — enables natural world generation for the Dawning, Blinding, Fading, and Glacial Archwood biomes. It is optional, so Archwood Good can still launch without it; however, these four biomes will not generate naturally unless TerraBlender is installed.
-- **Cloth Config** — provides an in-game configuration screen for Giant Archwood Trees.
+- [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental) — provides additional Archwood variants and integration.
+- [TerraBlender](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge) — enables natural world generation for the Dawning, Blinding, Fading, and Glacial Archwood biomes. It is optional, so Archwood Good can still launch without it; however, these four biomes will not generate naturally unless TerraBlender is installed.
+- [Cloth Config](https://www.curseforge.com/minecraft/mc-mods/cloth-config) — provides an in-game configuration screen for Giant Archwood Trees.
 
 Make sure you download dependency versions compatible with Minecraft 1.21.1 and your NeoForge installation. The exact dependency versions used for the current development build are listed in `gradle.properties`.
 
+</details>
+
 ## Configuration
+
+<details>
+<summary>Configuration Info</summary>
 
 Archwood Good provides configuration options for selected world-generation features, including:
 
@@ -158,19 +203,14 @@ Archwood Good provides configuration options for selected world-generation featu
 
 Configuration files are created in the instance's `config` folder after the mod has been launched. Available settings may vary by release.
 
-## Compatibility
-
-Archwood Good is designed for the Ars Nouveau and Ars Elemental ecosystem. It also includes compatibility and data support for the wider Archwood family, including recipes, tags, loot tables, and world-generation interactions.
-
-- Minecraft: **1.21.1**
-- Mod loader: **NeoForge**
-- Required mods: **Ars Nouveau** and **Ars Elemental**
+</details>
 
 ## Credits & License
 
 Archwood Good continues from the original Archwood Good project and fork provided by **Alexthw** and **Xel'Bayria**. **Xel'Bayria** developed the initial code for this project. **TheFloofyPoofy** created the project's custom texture assets and contributed to its ongoing development.
 
-<div class="spoiler" data-title="Click for more details">
+<details>
+<summary>Credits</summary>
 
 Archwood Good builds on the original Archwood Good project by **Alexthw** and **Xel'Bayria**.
 
@@ -180,6 +220,11 @@ Special thanks to the developers and contributors of:
 - [Ars Nouveau](https://github.com/Ars-Nouveau/Ars-Nouveau)
 - [Ars Elemental](https://github.com/Alexthw46/Ars-Elemental)
 
+</details>
+
+<details>
+<summary>License</summary>
+
 **License: Custom All Rights Reserved License.** Archwood Good is not released under the GPL, LGPL, or Unlicense. All rights are reserved by the respective rights holders, except for the limited permissions expressly granted for:
 
 - Including Archwood Good in modpacks, provided each user obtains the mod through its official CurseForge or Modrinth project page. Modpacks must not bundle, mirror, or independently redistribute the Archwood Good JAR.
@@ -187,11 +232,11 @@ Special thanks to the developers and contributors of:
 
 All other copying, modification for public distribution, redistribution, or reuse requires prior written permission from the relevant rights holders. See [LICENSE](LICENSE) for the complete terms.
 
+</details>
+
 ## Issues & Contributions
 
 Found a bug or have an idea? Please open an issue in the [GitHub issue tracker](https://github.com/BrandonPotter0/ArchwoodGood-Contained/issues). When reporting a problem, include your Minecraft version, NeoForge version, Archwood Good version, relevant dependency versions, and a crash report or log when available.
-
-</div>
 
 ---
 
