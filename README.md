@@ -43,7 +43,7 @@ Archwood Good adds 2 new Archwood colours & supports the 6 Archwood colours from
 - ⚪ **Blinding (White)** - NEW
 
 <details>
-<summary>Click for More Info</summary>
+<summary>Existing Children</summary>
 
 #### **Existing children: (List of blocks that are already added by Ars Nouveau & Ars Elemental):**
 - Logs
@@ -51,6 +51,13 @@ Archwood Good adds 2 new Archwood colours & supports the 6 Archwood colours from
 - Wood
 - Stripped Wood
 - Leaves
+
+</details>
+
+NOTE: these blocks (below) are what **Ars Nouveau** & **Ars Elemental** are missing
+
+<details>
+<summary>New Children</summary>
 
 #### **The following blocks are added for all Archwood Types:** 
 - Planks
@@ -60,7 +67,10 @@ Archwood Good adds 2 new Archwood colours & supports the 6 Archwood colours from
 - Leaves
 - Barrels
 
-NOTE: these blocks are what **Ars Nouveau** & **Ars Elemental** are missing
+</details>
+
+<details>
+<summary>New Blocks Coming Soon</summary>
 
 #### **New blocks coming soon:** 
 - Boats
