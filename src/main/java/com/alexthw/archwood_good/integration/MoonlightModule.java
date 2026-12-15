@@ -18,33 +18,40 @@ public class MoonlightModule {
                 .childBlockSuffix(WALL_HANGING_SIGN, "_hanging_wall_sign");
 
         woodReg.addSimpleFinder("ars_nouveau", "blue_archwood")
-                .childBlock("archfruit", "frostaya_pod");
+                .childBlock("archfruit", "frostaya_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
         woodReg.addSimpleFinder("ars_nouveau", "green_archwood")
-                .childBlock("archfruit", "mendosteen_pod");
+                .childBlock("archfruit", "mendosteen_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
         woodReg.addSimpleFinder("ars_nouveau", "red_archwood")
-                .childBlock("archfruit", "bombegranate_pod");
+                .childBlock("archfruit", "bombegranate_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
         woodReg.addSimpleFinder("ars_nouveau", "purple_archwood")
-                .childBlock("archfruit", "bastion_pod");
+                .childBlock("archfruit", "bastion_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
         //      ┌──────────────────────────────────────────────────────────┐
         //      │                      Ars Elemental                       │
         //      └──────────────────────────────────────────────────────────┘
         if (ModList.get().isLoaded("ars_elemental")) {
             woodReg.addSimpleFinder("ars_elemental", "yellow_archwood")
-                    .childBlock("archfruit", "flashpine_pod");
+                    .childBlock("archfruit", "flashpine_pod")
+                    .childBlockSuffix("barrel", "_barrel");
         }
 
         //      ┌──────────────────────────────────────────────────────────┐
         //      │                      Archwood Good                       │
         //      └──────────────────────────────────────────────────────────┘
         woodReg.addSimpleFinder("archwood_good", "white_archwood")
-                .childBlock("archfruit", "lightchee_pod");
+                .childBlock("archfruit", "lightchee_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
         woodReg.addSimpleFinder("archwood_good", "orange_archwood")
-                .childBlock("archfruit", "dawnberry_pod");
+                .childBlock("archfruit", "dawnberry_pod")
+                .childBlockSuffix("barrel", "_barrel");
 
     }
 }
