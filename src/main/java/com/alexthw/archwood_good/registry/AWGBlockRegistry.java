@@ -59,7 +59,7 @@ public class AWGBlockRegistry {
     public static final WoodType PURPLE_ARCHWOOD = register(new WoodType("ars_nouveau:purple_archwood", BlockSetType.OAK));
 
     // Ars Elemental
-    public static final WoodType YELLOW_ARCHWOOD = register(new WoodType("ars_nouveau:yellow_archwood", BlockSetType.OAK));
+    public static final WoodType YELLOW_ARCHWOOD = register(new WoodType("ars_elemental:yellow_archwood", BlockSetType.OAK));
 
 
     /// ─────────────────────────────────── Fading Archwood ────────────────────────────────────
