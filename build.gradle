@@ -5,6 +5,15 @@ plugins {
     id 'idea'
     id 'maven-publish'
     id 'net.neoforged.moddev' version '2.0+'
+    id 'com.hypherionmc.modutils.modpublisher' version '2.2.4'
+}
+
+// IDEA no longer automatically downloads sources/javadoc jars for dependencies, so we need to explicitly enable the behavior.
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
 }
 
 base {
@@ -18,11 +27,6 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 java.withSourcesJar()
 
 tasks.named('wrapper', Wrapper).configure {
-    // Define wrapper values here so as to not have to always do so when updating gradlew.properties.
-    // Switching this to Wrapper.DistributionType.ALL will download the full gradle sources that comes with
-    // documentation attached on cursor hover of gradle classes and methods. However, this comes with increased
-    // file size for Gradle. If you do switch this to ALL, run the Gradle wrapper task twice afterwards.
-    // (Verify by checking gradle/wrapper/gradle-wrapper.properties to see if distributionUrl now points to `-all`)
     distributionType = Wrapper.DistributionType.BIN
 }
 
@@ -217,6 +221,54 @@ tasks.named('sourcesJar', Jar) {
     archiveClassifier = "neoforge-sources"
 }
 
+//      ┌──────────────────────────────────────────────────────────┐
+//      │                       PUBLICATION                        │
+//      └──────────────────────────────────────────────────────────┘
+var env = System.getenv()
+var changelogFile = rootProject.file("changelog.md")
+var changelogText = changelogFile.exists() ? changelogFile.text : ""
+
+publisher {
+    apiKeys {
+        modrinth env.MODRINTH_TOKEN ?: ""
+        curseforge env.CURSEFORGE_TOKEN ?: ""
+    }
+
+//        setDebug(true)
+
+    setModrinthID(modrinth_project_id)
+    setCurseID(curseforge_project_id)
+
+    setGameVersions(minecraft_version)
+    setLoaders("neoforge")
+    setChangelog(changelogText)
+    setProjectVersion("${mod_version}-neoforge")
+    setVersionType(release_type)
+    setCurseEnvironment("both")
+
+    setArtifact(tasks.jar)
+    addAdditionalFile(tasks.sourcesJar)
+
+        setDisplayName("${mod_id}-${mod_version}-neoforge")
+        modrinthDepends {
+            required("ars-nouveau")
+            optional("ars-elemental")
+            optional("every-compat")
+            optional("terrablender-neoforge")
+            optional("cloth-config")
+        }
+
+        curseDepends {
+            required("ars-nouveau")
+            optional("ars-elemental")
+            optional("every-compat")
+            optional("terrablender-neoforge")
+            optional("cloth-config")
+
+
+    }
+}
+
 publishing {
     publications {
         mavenJava(MavenPublication) {
@@ -233,6 +285,9 @@ publishing {
     }
 }
 
+//      ┌──────────────────────────────────────────────────────────┐
+//      │                          TASKS                           │
+//      └──────────────────────────────────────────────────────────┘
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
 }
@@ -259,14 +314,6 @@ tasks.named('processResources', ProcessResources).configure {
             modsToml.text = modsToml.text.replace('${mod_homepage}', "${mod_homepage}")
             modsToml.text = modsToml.text.replace('${mod_github}', "${mod_github}")
         }
-    }
-}
-
-// IDEA no longer automatically downloads sources/javadoc jars for dependencies, so we need to explicitly enable the behavior.
-idea {
-    module {
-        downloadSources = true
-        downloadJavadoc = true
     }
 }
 
