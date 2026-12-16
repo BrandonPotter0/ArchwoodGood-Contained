@@ -1,7 +1,7 @@
 # Archwood Good
 
 <p align="center">
-  <img src=".github/assets/Floofys_Arcane_Pixel_Logo.png" alt="Archwood Good — Floofy the Archwizard of Archwood" width="100%">
+  <img src=".github/assets/NewArchwoodGood_DescriptionImage.jpg" alt="Archwood Good — Floofy the Archwizard of Archwood" width="100%">
 </p>
 
 <p align="center">
