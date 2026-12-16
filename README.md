@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BrandonPotter0/ArchwoodGood-Contained/releases/latest">Latest Release</a> ·
   <a href="https://github.com/BrandonPotter0/ArchwoodGood-Contained/issues">Report an Issue</a> ·
   <a href="https://github.com/BrandonPotter0/ArchwoodGood-Contained">Source Code</a>
 </p>
